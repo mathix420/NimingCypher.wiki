@@ -28,7 +28,7 @@
 
 ## How to decrypt a file
 
-    decrypted_sum_sha256 = crypter.decrypt_file(encrypted_bytes, "Path_of_the_file_decrypted", True)
+    decrypted_sum_sha256 = crypter.decrypt_file(encrypted_bytes, "Path_of_decrypted_file", True)
     #True mean the file will be open at the end of decryption (optional False by default)
     print(decrypted_sum_sha256) #normally the same as clear file
     
