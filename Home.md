@@ -1,5 +1,11 @@
 # Welcome to the NimingCypher wiki!
 
+## How to install NimingCypher
+
+Only type this on your terminal :
+
+    $ pip install NimingCypher
+
 ## How to initialize NimingCypher
 
     from NimingCypher import NCrypter
