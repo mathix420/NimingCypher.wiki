@@ -52,3 +52,27 @@ result = crypter.setkey("https://NewKey.com")
 if result == False:
     print("Error when getting the key!")
 ```
+
+# Exchange key
+
+## How to initialize NExchange
+
+```python
+from NimingCypher import NExchange
+exchanger = NExchange(2048)
+print('Your public key :\n', exchanger.public)
+```
+
+## How to encrypt a key
+
+```python
+crypto = exchanger.encrypt_key("https://YourKey.com","Recipient_Public_Key")
+print(crypto)
+```
+
+## How to decrypt a key
+
+```python
+the_key = exchanger.decrypt_key("crypto")
+print(the_key)
+```
