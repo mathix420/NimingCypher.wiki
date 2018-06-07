@@ -1,10 +1,14 @@
 # Welcome to the NimingCypher wiki!
 
+Here you can learn how to use NimingCypher properly !
+
 ## How to install NimingCypher
 
 Only type this on your terminal :
 
     $ pip install NimingCypher
+
+# Encrypt or decrypt data
 
 ## How to initialize NimingCypher
 
