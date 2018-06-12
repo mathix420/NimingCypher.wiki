@@ -1,6 +1,6 @@
 # Welcome to the NimingCypher wiki!
 
-Here you can learn [how to use NimingCypher](https://github.com/mathix420/NimingCypher/wiki#how-to-use-nimingcypher) properly !
+Here you can learn [how to use NimingCypher](#how-to-use-nimingcypher) properly !
 
 ## How to install NimingCypher
 
