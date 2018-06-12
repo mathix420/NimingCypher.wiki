@@ -26,8 +26,8 @@ Or if you want do it manually for some reasons 👨‍🚀 just type:
 
 ## How to use NimingCypher
 
-Here are some detailed example for [NCrypter](https://github.com/mathix420/NimingCypher/wiki/NCrypter) and [NExchange](https://github.com/mathix420/NimingCypher/wiki/NExchange)
+Here are some detailed example for [NCrypter](/mathix420/NimingCypher/wiki/NCrypter) and [NExchange](/mathix420/NimingCypher/wiki/NExchange)
 
 **Note:**
-* [NCrypter](https://github.com/mathix420/NimingCypher/wiki/NCrypter) is for encrypt/decrypt text and files
-* [NExchange](https://github.com/mathix420/NimingCypher/wiki/NExchange) is only for exchange keys and verify the identity of the correspondent
+* [NCrypter](/mathix420/NimingCypher/wiki/NCrypter) is for encrypt/decrypt text and files
+* [NExchange](/mathix420/NimingCypher/wiki/NExchange) is only for exchange keys and verify the identity of the correspondent
